@@ -1,0 +1,350 @@
+/* =========================
+CONFIGURACION GENERAL
+========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(180deg,#070812,#130d1d,#1b1024);
+color:white;
+overflow-x:hidden;
+min-height:100vh;
+}
+
+/* =========================
+BOTON MUSICA
+========================= */
+
+#musicBtn{
+position:fixed;
+top:20px;
+right:20px;
+z-index:999;
+border:none;
+padding:14px 20px;
+border-radius:30px;
+background:#ff5fa8;
+color:white;
+font-size:16px;
+cursor:pointer;
+box-shadow:0 0 20px rgba(255,95,168,.6);
+}
+
+/* =========================
+PORTADA
+========================= */
+
+.hero{
+text-align:center;
+padding-top:100px;
+padding-bottom:80px;
+}
+
+.hero h1{
+font-family:'Dancing Script',cursive;
+font-size:70px;
+color:#ff8fc7;
+text-shadow:0 0 25px #ff8fc7;
+}
+
+.hero p{
+margin-top:15px;
+font-size:20px;
+color:#ffd9ec;
+}
+
+/* =========================
+CARTA
+========================= */
+
+.envelope-section{
+display:flex;
+justify-content:center;
+margin:40px 0;
+}
+
+.envelope{
+width:330px;
+height:230px;
+position:relative;
+cursor:pointer;
+transition:.8s;
+}
+
+.front{
+position:absolute;
+width:100%;
+height:100%;
+background:#ffb6d5;
+border-radius:20px;
+box-shadow:0 0 25px rgba(255,182,213,.5);
+}
+
+.letter{
+position:absolute;
+width:90%;
+left:5%;
+top:10%;
+background:white;
+color:#444;
+padding:20px;
+border-radius:15px;
+transform:translateY(40px);
+opacity:0;
+transition:.8s;
+}
+
+.envelope.active .letter{
+transform:translateY(-70px);
+opacity:1;
+}
+
+.letter h2{
+text-align:center;
+margin-bottom:15px;
+color:#ff4f9c;
+}
+
+/* =========================
+CONTADOR
+========================= */
+
+.counter-box{
+text-align:center;
+padding:40px 20px;
+}
+
+.counter-box h2{
+margin-bottom:15px;
+}
+
+#counter{
+font-size:26px;
+font-weight:bold;
+color:#ff99cc;
+}
+
+/* =========================
+ARBOL
+========================= */
+
+.tree-section{
+position:relative;
+height:700px;
+margin-top:30px;
+}
+
+.tree{
+position:relative;
+width:100%;
+height:100%;
+}
+
+.trunk{
+position:absolute;
+bottom:120px;
+left:50%;
+transform:translateX(-50%);
+width:80px;
+height:240px;
+background:#6f4122;
+border-radius:20px;
+}
+
+.hearts{
+position:absolute;
+bottom:250px;
+left:50%;
+transform:translateX(-50%);
+width:360px;
+height:360px;
+border-radius:50%;
+}
+
+/* =========================
+CORAZONES DEL ARBOL
+========================= */
+
+.heart{
+position:absolute;
+font-size:28px;
+animation:wind 3s ease-in-out infinite;
+}
+
+@keyframes wind{
+
+0%{
+transform:translateX(-5px);
+}
+
+50%{
+transform:translateX(5px);
+}
+
+100%{
+transform:translateX(-5px);
+}
+
+}
+
+/* =========================
+FLORES SUELO
+========================= */
+
+.flowers{
+position:absolute;
+bottom:0;
+width:100%;
+height:120px;
+background:
+repeating-linear-gradient(
+90deg,
+#ff7eb6 0px,
+#ff7eb6 10px,
+transparent 10px,
+transparent 20px
+);
+opacity:.35;
+}
+
+/* =========================
+GALERIA
+========================= */
+
+.gallery{
+padding:60px 20px;
+text-align:center;
+}
+
+.gallery h2{
+margin-bottom:30px;
+font-size:32px;
+}
+
+.photos{
+display:flex;
+flex-direction:column;
+gap:30px;
+align-items:center;
+}
+
+.photo{
+background:white;
+padding:10px;
+border-radius:15px;
+width:300px;
+transform:rotate(-2deg);
+transition:.5s;
+}
+
+.photo:nth-child(2){
+transform:rotate(3deg);
+}
+
+.photo:nth-child(3){
+transform:rotate(-4deg);
+}
+
+.photo:hover{
+transform:scale(1.05);
+}
+
+.photo img{
+width:100%;
+border-radius:10px;
+display:block;
+}
+
+/* =========================
+MENSAJE FINAL
+========================= */
+
+.final-message{
+text-align:center;
+padding:80px 25px;
+}
+
+.final-message h2{
+font-size:40px;
+margin-bottom:20px;
+color:#ff8fc7;
+}
+
+.final-message p{
+font-size:20px;
+line-height:1.8;
+color:#ffe3ef;
+}
+
+/* =========================
+PETALOS
+========================= */
+
+.petal{
+position:fixed;
+top:-20px;
+font-size:20px;
+pointer-events:none;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+
+0%{
+transform:
+translateY(-20px)
+rotate(0deg);
+}
+
+100%{
+transform:
+translateY(120vh)
+translateX(100px)
+rotate(360deg);
+}
+
+}
+
+/* =========================
+ESTRELLAS
+========================= */
+
+.star{
+position:fixed;
+color:white;
+animation:blink 2s infinite;
+pointer-events:none;
+}
+
+@keyframes blink{
+
+50%{
+opacity:.2;
+}
+
+}
+
+/* =========================
+MOVIL
+========================= */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:55px;
+}
+
+#counter{
+font-size:20px;
+}
+
+.gallery h2{
+font-size:25px;
+}
+
+}
